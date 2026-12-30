@@ -6,6 +6,25 @@ A KirraSyncAU product.
 
 Coming to KirraRMM, following KirraWatch: a visible **Agent Actions** log in the portal menu reporting every agent task in plain English with expandable technical detail. Agents will auto-create tickets/cases and auto-close them only when verified; anything waiting on you will sit in **Action Needed**, with a weekly report summary. *Planned, not yet built.*
 
+## Help → About
+
+KirraRMM is planning-stage: there is no agent, portal or UI yet. When the UI ships it will follow the Kirra standard: **❓ Help →
+⭐ About** inside Help (no separate About tab), small version in the
+header/footer clicking through to About, and Copy system info
+(version + browser only, no passwords or tokens). Until then this section
+is the About page:
+
+- **Version/build:** no release yet (planning) — see
+  [releases/updates](https://github.com/KirraSyncAU/KirraRMM/releases) and
+  [changelog](https://github.com/KirraSyncAU/KirraRMM/blob/main/CHANGELOG.md)
+- **Repository:** [github.com/KirraSyncAU/KirraRMM](https://github.com/KirraSyncAU/KirraRMM) ·
+  **Organisation:** [github.com/KirraSyncAU](https://github.com/KirraSyncAU)
+- **Report an issue:** [github.com/KirraSyncAU/KirraRMM/issues](https://github.com/KirraSyncAU/KirraRMM/issues)
+  — include your OS/browser and what you expected; never include passwords or tokens
+- **Credit:** concept, idea and project management — **Rasel Mahmud**
+  (founder); developers **Ashi and Arizrah** on his team
+- **Licence:** MIT · **Copyright contact:** KirraSyncAU@gmail.com
+
 ## Copyright
 
 Copyright and takedown notices: see [COPYRIGHT.md](COPYRIGHT.md) — contact **KirraSyncAU@gmail.com**.
